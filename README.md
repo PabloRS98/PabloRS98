@@ -68,7 +68,7 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) | Self-hosted catalog for books, movies, series, games and podcasts. No cloud, no paid APIs, one Docker container | `Python` | 2026-12-11 |
+| [Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) | Self-hosted catalog for books, movies, series, games and podcasts. No cloud, no paid APIs, one Docker container | `Python` | 2026-12-22 |
 | [finance-tracker](https://github.com/PabloRS98/finance-tracker) | Local-first personal net worth, portfolio, and expense tracker built with FastAPI, SQLAlchemy & SQLite | `Python` | 2026-11-14 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
@@ -76,11 +76,11 @@ flowchart LR
 **Recent commits**
 
 <!--START_SECTION:activity-->
+- `2026-12-22` · [PabloRS98/Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) — [Add configurable TMDB language support and fix search result rendering (#80)](https://github.com/PabloRS98/Content-Media-Manager/commit/0b29d078609e8608d7992e44e7aa6bd5a4314b5e)
 - `2026-11-14` · [PabloRS98/finance-tracker](https://github.com/PabloRS98/finance-tracker) — [ci: avoid SIGPIPE in comprobar-rutas.sh under pipefail](https://github.com/PabloRS98/finance-tracker/commit/817154d19422e2b6d45a89eb7fd3b21bd4356e02)
 - `2026-11-14` · [PabloRS98/finance-tracker](https://github.com/PabloRS98/finance-tracker) — [docs: translate README to English and ignore local agent dirs](https://github.com/PabloRS98/finance-tracker/commit/165f09ccc64664381c3cb54ad3b87564014cdfdc)
 - `2026-11-14` · [PabloRS98/projects-dashboard](https://github.com/PabloRS98/projects-dashboard) — [docs: translate README/CI to English, add MIT license and remove local scratch a](https://github.com/PabloRS98/projects-dashboard/commit/13249cfd50eca9a06e5308694a634199b6e75936)
 - `2026-11-14` · [PabloRS98/Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) — [chore: untrack .claude settings and ignore local agent dirs](https://github.com/PabloRS98/Content-Media-Manager/commit/20551c3f7eae27a0627dbee4be7065f10d191ecd)
-- `2026-10-28` · [PabloRS98/Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) — [Merge pull request #67: 1.1.0, rediseño y tercera auditoría](https://github.com/PabloRS98/Content-Media-Manager/commit/0dfc1573f06570619164230ddbc44f0f5ab3b402)
 <!--END_SECTION:activity-->
 
 </details>
