@@ -68,7 +68,7 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) | Self-hosted catalog for books, movies, series, games and podcasts. No cloud, no paid APIs, one Docker container | `Python` | 2026-12-25 |
+| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-25 |
 | [finance-tracker](https://github.com/PabloRS98/finance-tracker) | Local-first personal net worth, portfolio, and expense tracker built with FastAPI, SQLAlchemy & SQLite | `Python` | 2026-11-14 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
@@ -76,11 +76,11 @@ flowchart LR
 **Recent commits**
 
 <!--START_SECTION:activity-->
-- `2026-12-22` · [PabloRS98/Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) — [Add configurable TMDB language support and fix search result rendering (#80)](https://github.com/PabloRS98/Content-Media-Manager/commit/0b29d078609e8608d7992e44e7aa6bd5a4314b5e)
-- `2026-11-14` · [PabloRS98/finance-tracker](https://github.com/PabloRS98/finance-tracker) — [ci: avoid SIGPIPE in comprobar-rutas.sh under pipefail](https://github.com/PabloRS98/finance-tracker/commit/817154d19422e2b6d45a89eb7fd3b21bd4356e02)
-- `2026-11-14` · [PabloRS98/finance-tracker](https://github.com/PabloRS98/finance-tracker) — [docs: translate README to English and ignore local agent dirs](https://github.com/PabloRS98/finance-tracker/commit/165f09ccc64664381c3cb54ad3b87564014cdfdc)
-- `2026-11-14` · [PabloRS98/projects-dashboard](https://github.com/PabloRS98/projects-dashboard) — [docs: translate README/CI to English, add MIT license and remove local scratch a](https://github.com/PabloRS98/projects-dashboard/commit/13249cfd50eca9a06e5308694a634199b6e75936)
-- `2026-11-14` · [PabloRS98/Content-Media-Manager](https://github.com/PabloRS98/Content-Media-Manager) — [chore: untrack .claude settings and ignore local agent dirs](https://github.com/PabloRS98/Content-Media-Manager/commit/20551c3f7eae27a0627dbee4be7065f10d191ecd)
+- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [chore(brand): rebrand Media Catalog to Helicon with updated screenshots and stor](https://github.com/PabloRS98/Helicon/commit/d68e3dfe24c4ac12ba75e9f041f3735d8e0cc7fc)
+- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [fix(covers): smart book queries, Wikipedia path encoding, anti-1x1 check and liv](https://github.com/PabloRS98/Helicon/commit/34a059342fd7da2835d980b4d009fcf700f4f7d7)
+- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [docs: update v2.0 screenshots, download buttons and entrypoint v1 migration fix](https://github.com/PabloRS98/Helicon/commit/f992207df45f6297dffa194218ae4851d8435927)
+- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [chore(release): prepare v2.0.0 changelog](https://github.com/PabloRS98/Helicon/commit/772a801d92ef8ce9e15d6173cbcbf771815ddb0e)
+- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [feat(v2): add onboarding guide, per-user visible media types, category color pic](https://github.com/PabloRS98/Helicon/commit/bb6f34a2d829db5a327156067b6259a3b182334d)
 <!--END_SECTION:activity-->
 
 </details>
