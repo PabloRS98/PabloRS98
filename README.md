@@ -69,19 +69,19 @@ flowchart LR
 | Repository | Description | Language | Last push |
 |---|---|---|---|
 | [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-29 |
-| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-26 |
-| [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Python` | 2026-11-14 |
+| [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-29 |
+| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-29 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
 
 **Recent commits**
 
 <!--START_SECTION:activity-->
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(ui): phase 1 themed controls, light mode consistency, exe icons and 2-col p](https://github.com/PabloRS98/vigia/commit/7e68b6a28a63484ffb797da885a557ced5e51217)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(security): phase 2 hardening, SHA-256 updater, async UAC and full tweak rol](https://github.com/PabloRS98/vigia/commit/d58de1809caa12ab24b1433ab0895f55282a58a8)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [perf(core): phase 0 stability, panic logging, layered zero-copy sampler and in-p](https://github.com/PabloRS98/vigia/commit/8a61aea66ab023f1745304b580902b226e86505d)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: add Phase 0 (stability/performance) and Phase 1 (visual polish) to roadmap](https://github.com/PabloRS98/vigia/commit/8a3968a8fb41fb0098457778f1699fb917a384fd)
-- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(assets): update Vigía app logo and icon](https://github.com/PabloRS98/vigia/commit/c90c516c518e262c5d1cfbf8d18b03ab8d08c2ec)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [fix(apps): launch Steam URIs via explorer shell, surface uninstall errors and ad](https://github.com/PabloRS98/vigia/commit/e47f6fb6ad9eab779df1726bb0d289fd59234988)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(release): bump version to 0.6.2](https://github.com/PabloRS98/vigia/commit/718d20680e25ec5b86c671ec293a3afda565e977)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [fix(apps): align fixed table columns, refine orphan detection and throttle launc](https://github.com/PabloRS98/vigia/commit/025ec42357a121e21c3fc3adc6d6c8a31dacf57f)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(release): bump version to 0.6.1](https://github.com/PabloRS98/vigia/commit/6bc179a2d2a3a0b560924cdf6f5c1786bbdadfed)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(ux): add uninstall safety badges and service descriptions with disable warn](https://github.com/PabloRS98/vigia/commit/3b95b85e8e2ca8b44995f389b4dec67afc2e93f2)
 <!--END_SECTION:activity-->
 
 </details>
