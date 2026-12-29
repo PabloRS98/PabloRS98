@@ -68,6 +68,7 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
+| [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-28 |
 | [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-26 |
 | [finance-tracker](https://github.com/PabloRS98/finance-tracker) | Local-first personal net worth, portfolio, and expense tracker built with FastAPI, SQLAlchemy & SQLite | `Python` | 2026-11-14 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
@@ -76,11 +77,11 @@ flowchart LR
 **Recent commits**
 
 <!--START_SECTION:activity-->
-- `2026-12-26` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [chore(brand): update Helicon logo across web, PWA, Tauri desktop icons and READM](https://github.com/PabloRS98/Helicon/commit/96ba56587b9c1fd3ca98f037a353257066996e08)
-- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [feat(support): add non-intrusive Buy Me a Coffee links in GitHub and app](https://github.com/PabloRS98/Helicon/commit/c0340c3d77cee26f937daf0d5fa70ea70a62f464)
-- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [chore(brand): rebrand Media Catalog to Helicon with updated screenshots and stor](https://github.com/PabloRS98/Helicon/commit/d68e3dfe24c4ac12ba75e9f041f3735d8e0cc7fc)
-- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [fix(covers): smart book queries, Wikipedia path encoding, anti-1x1 check and liv](https://github.com/PabloRS98/Helicon/commit/34a059342fd7da2835d980b4d009fcf700f4f7d7)
-- `2026-12-25` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [docs: update v2.0 screenshots, download buttons and entrypoint v1 migration fix](https://github.com/PabloRS98/Helicon/commit/f992207df45f6297dffa194218ae4851d8435927)
+- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(assets): update Vigía app logo and icon](https://github.com/PabloRS98/vigia/commit/c90c516c518e262c5d1cfbf8d18b03ab8d08c2ec)
+- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: update roadmap with full Neon audit backlog](https://github.com/PabloRS98/vigia/commit/935f084511f7e879fdc50b7a9ef0866d0b4247fb)
+- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat: release v0.3.0 with Ring-3 GPU/SMBIOS telemetry, Layer-0 customization and](https://github.com/PabloRS98/vigia/commit/abf0aeb26c0f6e927f19d6e2e7d5e92dfa63112b)
+- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: add technical roadmap from competitive deep research](https://github.com/PabloRS98/vigia/commit/611c23ea08aa994ff8902e3449e8653b77f3a713)
+- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat: fix admin relaunch, smooth animations, drive selector, app sorting, simple](https://github.com/PabloRS98/vigia/commit/11b94e7600f5445d6c1bcd39df89d23f2e57a4aa)
 <!--END_SECTION:activity-->
 
 </details>
