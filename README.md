@@ -68,20 +68,20 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-28 |
+| [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-29 |
 | [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-26 |
-| [finance-tracker](https://github.com/PabloRS98/finance-tracker) | Local-first personal net worth, portfolio, and expense tracker built with FastAPI, SQLAlchemy & SQLite | `Python` | 2026-11-14 |
+| [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Python` | 2026-11-14 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
 
 **Recent commits**
 
 <!--START_SECTION:activity-->
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(ui): phase 1 themed controls, light mode consistency, exe icons and 2-col p](https://github.com/PabloRS98/vigia/commit/7e68b6a28a63484ffb797da885a557ced5e51217)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(security): phase 2 hardening, SHA-256 updater, async UAC and full tweak rol](https://github.com/PabloRS98/vigia/commit/d58de1809caa12ab24b1433ab0895f55282a58a8)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [perf(core): phase 0 stability, panic logging, layered zero-copy sampler and in-p](https://github.com/PabloRS98/vigia/commit/8a61aea66ab023f1745304b580902b226e86505d)
+- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: add Phase 0 (stability/performance) and Phase 1 (visual polish) to roadmap](https://github.com/PabloRS98/vigia/commit/8a3968a8fb41fb0098457778f1699fb917a384fd)
 - `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(assets): update Vigía app logo and icon](https://github.com/PabloRS98/vigia/commit/c90c516c518e262c5d1cfbf8d18b03ab8d08c2ec)
-- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: update roadmap with full Neon audit backlog](https://github.com/PabloRS98/vigia/commit/935f084511f7e879fdc50b7a9ef0866d0b4247fb)
-- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat: release v0.3.0 with Ring-3 GPU/SMBIOS telemetry, Layer-0 customization and](https://github.com/PabloRS98/vigia/commit/abf0aeb26c0f6e927f19d6e2e7d5e92dfa63112b)
-- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [docs: add technical roadmap from competitive deep research](https://github.com/PabloRS98/vigia/commit/611c23ea08aa994ff8902e3449e8653b77f3a713)
-- `2026-12-28` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat: fix admin relaunch, smooth animations, drive selector, app sorting, simple](https://github.com/PabloRS98/vigia/commit/11b94e7600f5445d6c1bcd39df89d23f2e57a4aa)
 <!--END_SECTION:activity-->
 
 </details>
