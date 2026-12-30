@@ -68,20 +68,21 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
+| [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
+| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
+| [vela](https://github.com/PabloRS98/vela) | Ultralight, privacy-first desktop browser for Windows 11 written in Rust | `Rust` | 2026-12-29 |
 | [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-29 |
-| [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-29 |
-| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-29 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
 
 **Recent commits**
 
 <!--START_SECTION:activity-->
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [fix(apps): launch Steam URIs via explorer shell, surface uninstall errors and ad](https://github.com/PabloRS98/vigia/commit/e47f6fb6ad9eab779df1726bb0d289fd59234988)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(release): bump version to 0.6.2](https://github.com/PabloRS98/vigia/commit/718d20680e25ec5b86c671ec293a3afda565e977)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [fix(apps): align fixed table columns, refine orphan detection and throttle launc](https://github.com/PabloRS98/vigia/commit/025ec42357a121e21c3fc3adc6d6c8a31dacf57f)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [chore(release): bump version to 0.6.1](https://github.com/PabloRS98/vigia/commit/6bc179a2d2a3a0b560924cdf6f5c1786bbdadfed)
-- `2026-12-29` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [feat(ux): add uninstall safety badges and service descriptions with disable warn](https://github.com/PabloRS98/vigia/commit/3b95b85e8e2ca8b44995f389b4dec67afc2e93f2)
+- `2026-12-30` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [fix(desktop): annotate tauri::Url and build full Tauri v2 installers in Release ](https://github.com/PabloRS98/Midas/commit/d34370a2e1c41c185806f44925c637584034fc1a)
+- `2026-12-30` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [release: prepare Helicon v2.0.1 with unified assets, SECURITY.md and hardened up](https://github.com/PabloRS98/Helicon/commit/59de1f6f0ef5dcd4961a992f9e1a482f1f8d24ca)
+- `2026-12-29` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [feat(updater): fail-closed GitHub Releases auto-updater, SemVer 2.0, SHA256SUMS,](https://github.com/PabloRS98/Midas/commit/15d537ed765ca466f13b535dd33c375f34860216)
+- `2026-12-29` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [feat(updater): secure GitHub Releases auto-updater with SHA256SUMS, atomic swap ](https://github.com/PabloRS98/Helicon/commit/8ccd4dcb680d8d6de6115e730ea37033435ca51b)
+- `2026-12-29` · [PabloRS98/vela](https://github.com/PabloRS98/vela) — [chore: release v0.1.1 with integrated Settings auto-updater](https://github.com/PabloRS98/vela/commit/8362c95d17e6cab7410e8e1c21dc942efe301dc7)
 <!--END_SECTION:activity-->
 
 </details>
