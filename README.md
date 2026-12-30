@@ -69,20 +69,20 @@ flowchart LR
 | Repository | Description | Language | Last push |
 |---|---|---|---|
 | [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
+| [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-30 |
+| [vela](https://github.com/PabloRS98/vela) | Ultralight, privacy-first desktop browser for Windows 11 written in Rust | `Rust` | 2026-12-30 |
 | [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
-| [vela](https://github.com/PabloRS98/vela) | Ultralight, privacy-first desktop browser for Windows 11 written in Rust | `Rust` | 2026-12-29 |
-| [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-29 |
 | [projects-dashboard](https://github.com/PabloRS98/projects-dashboard) | Self-hosted multi-forge project dashboard (GitHub/GitLab/Bitbucket) with local git scanning and Telegram alerts | `Python` | 2026-11-14 |
 <!--END_SECTION:repos-->
 
 **Recent commits**
 
 <!--START_SECTION:activity-->
-- `2026-12-30` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [release: Helicon v2.0.2 (no CMD window on Windows + synthetic demo screenshots)](https://github.com/PabloRS98/Helicon/commit/32cbcd44e5408594eba3ea1bd157c0616095f7c3)
-- `2026-12-30` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [fix(windows): hide console CMD window in release builds (windows_subsystem)](https://github.com/PabloRS98/Helicon/commit/38747c789671a738a45c55a41f00a77131e837be)
-- `2026-12-30` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [fix(desktop): prevent duplicate main window crash, set NSIS currentUser, bump to](https://github.com/PabloRS98/Midas/commit/07a45c85cf22eaff790d84b8414835958f4052fd)
-- `2026-12-30` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [chore(privacy): replace screenshots with synthetic demo data and remove personal](https://github.com/PabloRS98/Helicon/commit/a915e811cd35f06d2c09bdd3d437db3f862e6a56)
-- `2026-12-30` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [fix(desktop): annotate tauri::Url and build full Tauri v2 installers in Release ](https://github.com/PabloRS98/Midas/commit/d34370a2e1c41c185806f44925c637584034fc1a)
+- `2026-12-30` · [PabloRS98/vigia](https://github.com/PabloRS98/vigia) — [v0.7.0: rollback watchdog, startup update prompt, alerts, SMART, Layer-0 customi](https://github.com/PabloRS98/vigia/commit/94644afda1a17e34903762b3522dc76ca4753f94)
+- `2026-12-30` · [PabloRS98/vela](https://github.com/PabloRS98/vela) — [feat: release v0.1.2 with safe rollback watcher, GUI subsystem fix, single title](https://github.com/PabloRS98/vela/commit/535da5bebfa987f9df3717dacdbb8f5031c4b0c6)
+- `2026-12-30` · [PabloRS98/Helicon](https://github.com/PabloRS98/Helicon) — [release: Helicon v2.0.3 (signed Tauri v2 updater with pre-update backup and roll](https://github.com/PabloRS98/Helicon/commit/cc8a7daa8a0a916ed9e85b1898f3f358904fd1b8)
+- `2026-12-30` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [feat(updater): migrate to signed tauri-plugin-updater with pre-update backup, re](https://github.com/PabloRS98/Midas/commit/c5c10f0e5cb2b7047a9df240805b114bc4c1c025)
+- `2026-12-30` · [PabloRS98/Midas](https://github.com/PabloRS98/Midas) — [fix(scheduler): compute snapshots and intraday invested cost from operations + F](https://github.com/PabloRS98/Midas/commit/6ef0504025a4553346e079d8b46a7bc4ead641cd)
 <!--END_SECTION:activity-->
 
 </details>
