@@ -68,7 +68,7 @@ flowchart LR
 <!--START_SECTION:repos-->
 | Repository | Description | Language | Last push |
 |---|---|---|---|
-| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
+| [Helicon](https://github.com/PabloRS98/Helicon) | Helicon — Local-first catalog in Rust for books, movies, series, anime, manga, games & podcasts. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2027-01-01 |
 | [vigia](https://github.com/PabloRS98/vigia) | Free, open-source Windows task manager, disk cleaner, privacy manager, and uninstaller built with Rust and Slint | `Rust` | 2026-12-30 |
 | [vela](https://github.com/PabloRS98/vela) | Ultralight, privacy-first desktop browser for Windows 11 written in Rust | `Rust` | 2026-12-30 |
 | [Midas](https://github.com/PabloRS98/Midas) | Midas — Local-first personal finance & investment tracker in Rust. Docker + native desktop app (Tauri v2). Zero cloud, zero paid APIs. | `Rust` | 2026-12-30 |
